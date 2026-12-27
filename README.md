@@ -6,7 +6,8 @@
 
 A MonkeyType-inspired typing TUI
 
-![Typing a Terry Pratchett quote in the terminal](docs/screenshot.webp)
+<img src="docs/screenshot.webp" alt="Typing a Terry Pratchett quote in the terminal" width="600">
+
 ## Usage
 
 ### Typing practice (Go)
