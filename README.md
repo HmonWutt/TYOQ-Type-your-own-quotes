@@ -6,6 +6,7 @@
 
 A MonkeyType-inspired typing TUI
 
+![Typing a Terry Pratchett quote in the terminal](docs/screenshot.webp)
 ## Usage
 
 ### Typing practice (Go)
